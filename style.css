@@ -1,0 +1,28 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+html {
+    scroll-behavior: smooth;  /*kontrolisano skrolovanje prema npr."buyButton" elementu*/ 
+}
+.picture {
+    background: url(slike/slika.jpg);  /*dodavanje slike kao da je pozadina - metod background*/  
+    height: 100vh;          /*visina slike jeste 100% visine prozora, tj 100% prostora u Chrome (vh unit)*/   
+    width: 100%;            /*sirina slike jeste 100% sirine prozora*/ 
+    background-repeat: no-repeat;
+    background-size: cover;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;     /*elementi se postavljaju jedan ispod drugog*/
+    text-shadow: 0px 0px 10px #30e91e;    /*dodaje efekat GLOW nekom tekstu u klasi*/
+    background-attachment:fixed;   /* ova metoda nam daje efekat scroll-a (slika stoji u mestu)*/
+}
+.tickets {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    margin:50px;
+}
